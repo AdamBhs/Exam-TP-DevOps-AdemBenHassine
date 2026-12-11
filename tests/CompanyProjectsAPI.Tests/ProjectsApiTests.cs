@@ -72,7 +72,7 @@ public class ProjectsApiTests : IClassFixture<WebApplicationFactory<Program>>
     [Fact]
     public async Task Post_Task_ReturnsCreatedAndValidTask()
     {
-        // Arrange
+        // Arrange Arrange
         var taskToCreate = new TaskItem(0, "Write Integration Tests", "In Progress", "High");
         // Act
         var response = await _client.PostAsJsonAsync("/api/tasks/create", taskToCreate);
