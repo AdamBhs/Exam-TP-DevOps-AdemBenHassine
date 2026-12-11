@@ -13,7 +13,7 @@ RUN dotnet publish src/CompanyProjectsApi/CompanyProjectsApi.csproj -c Release -
 
 FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS runtime
 WORKDIR /app
-
+#Test
 # TODO 3 : Exposer le port d'écoute interne par défaut (8080)
 EXPOSE 8080
 
